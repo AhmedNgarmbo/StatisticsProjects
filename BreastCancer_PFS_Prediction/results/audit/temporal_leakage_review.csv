@@ -1,0 +1,9 @@
+feature_group,engineered_window,observed_timing,risk_if_prediction_at_baseline,risk_if_prediction_after_day_99,action
+VS,Days 0–99,"108 pre-baseline records; 4,524 records on days 0–99",HIGH,"LOW, subject to exact rules",Use only if measurements through the prediction cutoff are allowed.
+ECOG,Days 0–99,"All 4,311 training records are days 0–99",HIGH,"LOW, subject to exact rules",Use only if measurements through the prediction cutoff are allowed.
+ECG,Days 0–99,"2,069 training records in window; 255 pre-baseline",HIGH,"LOW, subject to exact rules",Check same-day duplicates and study-type structural missingness.
+QS1 / QS2,Days 0–99,Almost all records are days 0–99,HIGH,"LOW, subject to exact rules",Verify scoring direction and cutoff eligibility.
+PriorMED,Historical treatments plus selected interval summaries,29 treatment end dates are days 0–99; 54 end dates missing,MEDIUM to HIGH,LOW to MEDIUM,Review PTMED_END_ON_OR_AFTER_BASELINE and all interval-derived fields.
+PriorRAD,"Historical, ongoing, and new treatment summaries",7 starts during days 0–99; 30 ends during days 0–99,HIGH,LOW to MEDIUM,Review RADIO_ONGOING_AT_BASELINE and RADIO_NEW_TREATMENTS_0_99.
+PriorSUR,Historical surgery,All valid surgery dates are before baseline,LOW,LOW,Check conflicting duplicate patient-date records and code definitions.
+Main table,Depends on variable definition,Includes baseline-coded variables such as STAGEBSL,UNKNOWN,UNKNOWN,Verify collection time and meaning in the official data dictionary.
