@@ -461,7 +461,7 @@ SUR_FIRST_DAY,Prior_surgery
 SUR_LAST_DAY,Prior_surgery
 SUR_RESIDIS_MISSING,Prior_surgery
 SUR_RESIDIS_UNIQUE,Prior_surgery
-SUR_DAYS_BEFORE_BASELINE,Prior_surgery
+SUR_LAST_DAY_RELATIVE_TO_BASELINE,Prior_surgery
 SUR_RESIDIS_0_COUNT,Prior_surgery
 SUR_RESIDIS_1_COUNT,Prior_surgery
 SUR_RESIDIS_98_COUNT,Prior_surgery

@@ -1,0 +1,17 @@
+dataset,exact_duplicate_rows_removed,rows_after_exact_deduplication
+VS_train,0,4632
+VS_test,0,8
+ECOG_train,0,4311
+ECOG_test,0,7
+ECG_train,0,2324
+ECG_test,0,6
+PriorMED_train,0,1180
+PriorMED_test,0,4
+PriorRAD_train,0,738
+PriorRAD_test,0,3
+PriorSUR_train,0,909
+PriorSUR_test,0,4
+QS1_train,0,1336
+QS1_test,0,6
+QS2_train,0,1335
+QS2_test,0,6
