@@ -1,0 +1,17 @@
+{
+  "model": "Regularized Cox proportional hazards",
+  "landmark_day": 99,
+  "day99_cutoff_confirmed_from_competition_overview": true,
+  "training_patients": 1146,
+  "test_patients": 6,
+  "predictors_after_notebook05_exclusions": 428,
+  "final_predictor_count": 428,
+  "cox_validation_harrell_c": 0.6160318701366395,
+  "rsf_validation_harrell_c": 0.5914218697643248,
+  "validation_domain": "STUDYTYPE=2 only",
+  "competition_score": "equal-weight mean of Study Type 1 and Study Type 2 Harrell C-indices; complete score unavailable from current labeled training data",
+  "studytype1_direct_validation_available": false,
+  "risk_direction": "higher prediction means higher hazard / shorter expected PFS",
+  "temporal_leakage_note": "Dated supplementary features are cutoff-filtered in Notebook 04; main-table variable definitions and timing still require source-level review.",
+  "correlated_features_policy": "No automatic removal based solely on correlation threshold."
+}

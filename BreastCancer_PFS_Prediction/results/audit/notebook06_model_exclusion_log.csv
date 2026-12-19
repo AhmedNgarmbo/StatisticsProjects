@@ -1,0 +1,85 @@
+feature,reason
+CMATC_10,Notebook 05 safe_feature_exclusions.csv
+CMATC_11,Notebook 05 safe_feature_exclusions.csv
+CMATC_13,Notebook 05 safe_feature_exclusions.csv
+CMATC_14,Notebook 05 safe_feature_exclusions.csv
+CMATC_15,Notebook 05 safe_feature_exclusions.csv
+CMATC_16,Notebook 05 safe_feature_exclusions.csv
+CMATC_18,Notebook 05 safe_feature_exclusions.csv
+CMATC_19,Notebook 05 safe_feature_exclusions.csv
+CMATC_22,Notebook 05 safe_feature_exclusions.csv
+CMATC_24,Notebook 05 safe_feature_exclusions.csv
+CMATC_25,Notebook 05 safe_feature_exclusions.csv
+CMATC_27,Notebook 05 safe_feature_exclusions.csv
+CMATC_28,Notebook 05 safe_feature_exclusions.csv
+CMATC_29,Notebook 05 safe_feature_exclusions.csv
+CMATC_30,Notebook 05 safe_feature_exclusions.csv
+CMATC_31,Notebook 05 safe_feature_exclusions.csv
+CMATC_32,Notebook 05 safe_feature_exclusions.csv
+CMATC_33,Notebook 05 safe_feature_exclusions.csv
+CMATC_34,Notebook 05 safe_feature_exclusions.csv
+CMATC_35,Notebook 05 safe_feature_exclusions.csv
+CMATC_38,Notebook 05 safe_feature_exclusions.csv
+CMATC_39,Notebook 05 safe_feature_exclusions.csv
+CMATC_4,Notebook 05 safe_feature_exclusions.csv
+CMATC_41,Notebook 05 safe_feature_exclusions.csv
+CMATC_42,Notebook 05 safe_feature_exclusions.csv
+CMATC_43,Notebook 05 safe_feature_exclusions.csv
+CMATC_44,Notebook 05 safe_feature_exclusions.csv
+CMATC_45,Notebook 05 safe_feature_exclusions.csv
+CMATC_46,Notebook 05 safe_feature_exclusions.csv
+CMATC_47,Notebook 05 safe_feature_exclusions.csv
+CMATC_48,Notebook 05 safe_feature_exclusions.csv
+CMATC_49,Notebook 05 safe_feature_exclusions.csv
+CMATC_5,Notebook 05 safe_feature_exclusions.csv
+CMATC_50,Notebook 05 safe_feature_exclusions.csv
+CMATC_51,Notebook 05 safe_feature_exclusions.csv
+CMATC_52,Notebook 05 safe_feature_exclusions.csv
+CMATC_53,Notebook 05 safe_feature_exclusions.csv
+CMATC_54,Notebook 05 safe_feature_exclusions.csv
+CMATC_55,Notebook 05 safe_feature_exclusions.csv
+CMATC_56,Notebook 05 safe_feature_exclusions.csv
+CMATC_58,Notebook 05 safe_feature_exclusions.csv
+CMATC_6,Notebook 05 safe_feature_exclusions.csv
+CMATC_60,Notebook 05 safe_feature_exclusions.csv
+CMATC_61,Notebook 05 safe_feature_exclusions.csv
+CMATC_63,Notebook 05 safe_feature_exclusions.csv
+CMATC_64,Notebook 05 safe_feature_exclusions.csv
+CMATC_66,Notebook 05 safe_feature_exclusions.csv
+CMATC_67,Notebook 05 safe_feature_exclusions.csv
+CMATC_68,Notebook 05 safe_feature_exclusions.csv
+CMATC_69,Notebook 05 safe_feature_exclusions.csv
+CMATC_7,Notebook 05 safe_feature_exclusions.csv
+CMATC_70,Notebook 05 safe_feature_exclusions.csv
+CMATC_8,Notebook 05 safe_feature_exclusions.csv
+CMATC_9,Notebook 05 safe_feature_exclusions.csv
+CTCHLG_2,Notebook 05 safe_feature_exclusions.csv
+ECOG_BASELINE_UNIQUE,Notebook 05 safe_feature_exclusions.csv
+EGHEARTRAT_STD,Notebook 05 safe_feature_exclusions.csv
+MHHLG_23,Notebook 05 safe_feature_exclusions.csv
+PRINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+PTMED_ONGOING_AT_CUTOFF,Notebook 05 safe_feature_exclusions.csv
+QRSINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+QS1_SCORE2_COUNT,Notebook 05 safe_feature_exclusions.csv
+QTCFTIME_STD,Notebook 05 safe_feature_exclusions.csv
+QTINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_END_MISSING,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_INVALID_INTERVALS,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_START_MISSING,Notebook 05 safe_feature_exclusions.csv
+RADIO_ONGOING_AT_CUTOFF,Notebook 05 safe_feature_exclusions.csv
+RRINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+SAEHLG_3,Notebook 05 safe_feature_exclusions.csv
+SAEHLG_37,Notebook 05 safe_feature_exclusions.csv
+VS_HEIGHT_LAST,Notebook 05 safe_feature_exclusions.csv
+VS_HEIGHT_MAX,Notebook 05 safe_feature_exclusions.csv
+VS_PULSE_PRESSURE_COUNT,Notebook 05 safe_feature_exclusions.csv
+VS_SYSBP_COUNT,Notebook 05 safe_feature_exclusions.csv
+STUDYTYPE,No variation in labeled training data
+SAEHLG_10,No variation in labeled training data
+SAEHLG_29,No variation in labeled training data
+CMATC_2,No variation in labeled training data
+CMATC_3,No variation in labeled training data
+THERAPY5,No variation in labeled training data
+VS_HEIGHT_STD,No variation in labeled training data
+PTMED_START_MISSING,No variation in labeled training data
+RADIO_START_MISSING,No variation in labeled training data
