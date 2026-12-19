@@ -1,0 +1,17 @@
+Audit,Result
+Training patients,1146
+Test patients,6
+Predictor columns,510
+Duplicate predictor pairs,1614
+Duplicate groups,10
+Constant training features,58
+Near-constant features,0
+Constant features varying in test,4
+Training features with missing values,414
+Test features with missing values,375
+Features completely missing in test,6
+Potential outcome leakage candidates,0
+Temporal features,108
+Prior-treatment features,38
+Features outside training range,5
+Highly correlated pairs,100
