@@ -1,277 +1,81 @@
 feature,reason
-CMATC_10,Notebook 05 training-only exclusion
-CMATC_11,Notebook 05 training-only exclusion
-CMATC_13,Notebook 05 training-only exclusion
-CMATC_14,Notebook 05 training-only exclusion
-CMATC_15,Notebook 05 training-only exclusion
-CMATC_16,Notebook 05 training-only exclusion
-CMATC_18,Notebook 05 training-only exclusion
-CMATC_19,Notebook 05 training-only exclusion
-CMATC_2,Notebook 05 training-only exclusion
-CMATC_22,Notebook 05 training-only exclusion
-CMATC_24,Notebook 05 training-only exclusion
-CMATC_25,Notebook 05 training-only exclusion
-CMATC_27,Notebook 05 training-only exclusion
-CMATC_28,Notebook 05 training-only exclusion
-CMATC_29,Notebook 05 training-only exclusion
-CMATC_3,Notebook 05 training-only exclusion
-CMATC_30,Notebook 05 training-only exclusion
-CMATC_31,Notebook 05 training-only exclusion
-CMATC_32,Notebook 05 training-only exclusion
-CMATC_33,Notebook 05 training-only exclusion
-CMATC_34,Notebook 05 training-only exclusion
-CMATC_35,Notebook 05 training-only exclusion
-CMATC_38,Notebook 05 training-only exclusion
-CMATC_39,Notebook 05 training-only exclusion
-CMATC_4,Notebook 05 training-only exclusion
-CMATC_41,Notebook 05 training-only exclusion
-CMATC_42,Notebook 05 training-only exclusion
-CMATC_43,Notebook 05 training-only exclusion
-CMATC_44,Notebook 05 training-only exclusion
-CMATC_45,Notebook 05 training-only exclusion
-CMATC_46,Notebook 05 training-only exclusion
-CMATC_47,Notebook 05 training-only exclusion
-CMATC_48,Notebook 05 training-only exclusion
-CMATC_49,Notebook 05 training-only exclusion
-CMATC_5,Notebook 05 training-only exclusion
-CMATC_50,Notebook 05 training-only exclusion
-CMATC_51,Notebook 05 training-only exclusion
-CMATC_52,Notebook 05 training-only exclusion
-CMATC_53,Notebook 05 training-only exclusion
-CMATC_54,Notebook 05 training-only exclusion
-CMATC_55,Notebook 05 training-only exclusion
-CMATC_56,Notebook 05 training-only exclusion
-CMATC_58,Notebook 05 training-only exclusion
-CMATC_6,Notebook 05 training-only exclusion
-CMATC_60,Notebook 05 training-only exclusion
-CMATC_61,Notebook 05 training-only exclusion
-CMATC_63,Notebook 05 training-only exclusion
-CMATC_64,Notebook 05 training-only exclusion
-CMATC_66,Notebook 05 training-only exclusion
-CMATC_67,Notebook 05 training-only exclusion
-CMATC_68,Notebook 05 training-only exclusion
-CMATC_69,Notebook 05 training-only exclusion
-CMATC_7,Notebook 05 training-only exclusion
-CMATC_70,Notebook 05 training-only exclusion
-CMATC_8,Notebook 05 training-only exclusion
-CMATC_9,Notebook 05 training-only exclusion
-STUDYTYPE,Notebook 05 training-only exclusion
-THERAPY5,Notebook 05 training-only exclusion
-CMATC_1,Unverified Day-99 timing; temporal holdout
-CMATC_12,Unverified Day-99 timing; temporal holdout
-CMATC_17,Unverified Day-99 timing; temporal holdout
-CMATC_20,Unverified Day-99 timing; temporal holdout
-CMATC_21,Unverified Day-99 timing; temporal holdout
-CMATC_23,Unverified Day-99 timing; temporal holdout
-CMATC_26,Unverified Day-99 timing; temporal holdout
-CMATC_36,Unverified Day-99 timing; temporal holdout
-CMATC_37,Unverified Day-99 timing; temporal holdout
-CMATC_40,Unverified Day-99 timing; temporal holdout
-CMATC_57,Unverified Day-99 timing; temporal holdout
-CMATC_59,Unverified Day-99 timing; temporal holdout
-CMATC_62,Unverified Day-99 timing; temporal holdout
-CMCOUNT,Unverified Day-99 timing; temporal holdout
-CTCCOUNT,Unverified Day-99 timing; temporal holdout
-CTCHLG_1,Unverified Day-99 timing; temporal holdout
-CTCHLG_10,Unverified Day-99 timing; temporal holdout
-CTCHLG_11,Unverified Day-99 timing; temporal holdout
-CTCHLG_12,Unverified Day-99 timing; temporal holdout
-CTCHLG_13,Unverified Day-99 timing; temporal holdout
-CTCHLG_14,Unverified Day-99 timing; temporal holdout
-CTCHLG_15,Unverified Day-99 timing; temporal holdout
-CTCHLG_16,Unverified Day-99 timing; temporal holdout
-CTCHLG_17,Unverified Day-99 timing; temporal holdout
-CTCHLG_18,Unverified Day-99 timing; temporal holdout
-CTCHLG_19,Unverified Day-99 timing; temporal holdout
-CTCHLG_2,Unverified Day-99 timing; temporal holdout
-CTCHLG_20,Unverified Day-99 timing; temporal holdout
-CTCHLG_21,Unverified Day-99 timing; temporal holdout
-CTCHLG_22,Unverified Day-99 timing; temporal holdout
-CTCHLG_23,Unverified Day-99 timing; temporal holdout
-CTCHLG_24,Unverified Day-99 timing; temporal holdout
-CTCHLG_25,Unverified Day-99 timing; temporal holdout
-CTCHLG_3,Unverified Day-99 timing; temporal holdout
-CTCHLG_4,Unverified Day-99 timing; temporal holdout
-CTCHLG_5,Unverified Day-99 timing; temporal holdout
-CTCHLG_6,Unverified Day-99 timing; temporal holdout
-CTCHLG_7,Unverified Day-99 timing; temporal holdout
-CTCHLG_8,Unverified Day-99 timing; temporal holdout
-CTCHLG_9,Unverified Day-99 timing; temporal holdout
-CTCSOC_1,Unverified Day-99 timing; temporal holdout
-CTCSOC_10,Unverified Day-99 timing; temporal holdout
-CTCSOC_11,Unverified Day-99 timing; temporal holdout
-CTCSOC_12,Unverified Day-99 timing; temporal holdout
-CTCSOC_13,Unverified Day-99 timing; temporal holdout
-CTCSOC_14,Unverified Day-99 timing; temporal holdout
-CTCSOC_15,Unverified Day-99 timing; temporal holdout
-CTCSOC_16,Unverified Day-99 timing; temporal holdout
-CTCSOC_17,Unverified Day-99 timing; temporal holdout
-CTCSOC_2,Unverified Day-99 timing; temporal holdout
-CTCSOC_3,Unverified Day-99 timing; temporal holdout
-CTCSOC_4,Unverified Day-99 timing; temporal holdout
-CTCSOC_5,Unverified Day-99 timing; temporal holdout
-CTCSOC_6,Unverified Day-99 timing; temporal holdout
-CTCSOC_7,Unverified Day-99 timing; temporal holdout
-CTCSOC_8,Unverified Day-99 timing; temporal holdout
-CTCSOC_9,Unverified Day-99 timing; temporal holdout
-MHCOUNT,Unverified Day-99 timing; temporal holdout
-MHHLG_1,Unverified Day-99 timing; temporal holdout
-MHHLG_10,Unverified Day-99 timing; temporal holdout
-MHHLG_11,Unverified Day-99 timing; temporal holdout
-MHHLG_12,Unverified Day-99 timing; temporal holdout
-MHHLG_13,Unverified Day-99 timing; temporal holdout
-MHHLG_14,Unverified Day-99 timing; temporal holdout
-MHHLG_15,Unverified Day-99 timing; temporal holdout
-MHHLG_16,Unverified Day-99 timing; temporal holdout
-MHHLG_17,Unverified Day-99 timing; temporal holdout
-MHHLG_18,Unverified Day-99 timing; temporal holdout
-MHHLG_19,Unverified Day-99 timing; temporal holdout
-MHHLG_2,Unverified Day-99 timing; temporal holdout
-MHHLG_20,Unverified Day-99 timing; temporal holdout
-MHHLG_21,Unverified Day-99 timing; temporal holdout
-MHHLG_22,Unverified Day-99 timing; temporal holdout
-MHHLG_23,Unverified Day-99 timing; temporal holdout
-MHHLG_24,Unverified Day-99 timing; temporal holdout
-MHHLG_25,Unverified Day-99 timing; temporal holdout
-MHHLG_26,Unverified Day-99 timing; temporal holdout
-MHHLG_27,Unverified Day-99 timing; temporal holdout
-MHHLG_28,Unverified Day-99 timing; temporal holdout
-MHHLG_29,Unverified Day-99 timing; temporal holdout
-MHHLG_3,Unverified Day-99 timing; temporal holdout
-MHHLG_30,Unverified Day-99 timing; temporal holdout
-MHHLG_31,Unverified Day-99 timing; temporal holdout
-MHHLG_32,Unverified Day-99 timing; temporal holdout
-MHHLG_33,Unverified Day-99 timing; temporal holdout
-MHHLG_34,Unverified Day-99 timing; temporal holdout
-MHHLG_35,Unverified Day-99 timing; temporal holdout
-MHHLG_36,Unverified Day-99 timing; temporal holdout
-MHHLG_37,Unverified Day-99 timing; temporal holdout
-MHHLG_38,Unverified Day-99 timing; temporal holdout
-MHHLG_39,Unverified Day-99 timing; temporal holdout
-MHHLG_4,Unverified Day-99 timing; temporal holdout
-MHHLG_40,Unverified Day-99 timing; temporal holdout
-MHHLG_41,Unverified Day-99 timing; temporal holdout
-MHHLG_42,Unverified Day-99 timing; temporal holdout
-MHHLG_43,Unverified Day-99 timing; temporal holdout
-MHHLG_44,Unverified Day-99 timing; temporal holdout
-MHHLG_45,Unverified Day-99 timing; temporal holdout
-MHHLG_46,Unverified Day-99 timing; temporal holdout
-MHHLG_47,Unverified Day-99 timing; temporal holdout
-MHHLG_48,Unverified Day-99 timing; temporal holdout
-MHHLG_49,Unverified Day-99 timing; temporal holdout
-MHHLG_5,Unverified Day-99 timing; temporal holdout
-MHHLG_50,Unverified Day-99 timing; temporal holdout
-MHHLG_51,Unverified Day-99 timing; temporal holdout
-MHHLG_52,Unverified Day-99 timing; temporal holdout
-MHHLG_53,Unverified Day-99 timing; temporal holdout
-MHHLG_54,Unverified Day-99 timing; temporal holdout
-MHHLG_55,Unverified Day-99 timing; temporal holdout
-MHHLG_56,Unverified Day-99 timing; temporal holdout
-MHHLG_57,Unverified Day-99 timing; temporal holdout
-MHHLG_58,Unverified Day-99 timing; temporal holdout
-MHHLG_59,Unverified Day-99 timing; temporal holdout
-MHHLG_6,Unverified Day-99 timing; temporal holdout
-MHHLG_60,Unverified Day-99 timing; temporal holdout
-MHHLG_61,Unverified Day-99 timing; temporal holdout
-MHHLG_62,Unverified Day-99 timing; temporal holdout
-MHHLG_63,Unverified Day-99 timing; temporal holdout
-MHHLG_64,Unverified Day-99 timing; temporal holdout
-MHHLG_65,Unverified Day-99 timing; temporal holdout
-MHHLG_66,Unverified Day-99 timing; temporal holdout
-MHHLG_67,Unverified Day-99 timing; temporal holdout
-MHHLG_68,Unverified Day-99 timing; temporal holdout
-MHHLG_69,Unverified Day-99 timing; temporal holdout
-MHHLG_7,Unverified Day-99 timing; temporal holdout
-MHHLG_70,Unverified Day-99 timing; temporal holdout
-MHHLG_71,Unverified Day-99 timing; temporal holdout
-MHHLG_72,Unverified Day-99 timing; temporal holdout
-MHHLG_8,Unverified Day-99 timing; temporal holdout
-MHHLG_9,Unverified Day-99 timing; temporal holdout
-MHSOC_1,Unverified Day-99 timing; temporal holdout
-MHSOC_10,Unverified Day-99 timing; temporal holdout
-MHSOC_11,Unverified Day-99 timing; temporal holdout
-MHSOC_12,Unverified Day-99 timing; temporal holdout
-MHSOC_13,Unverified Day-99 timing; temporal holdout
-MHSOC_14,Unverified Day-99 timing; temporal holdout
-MHSOC_15,Unverified Day-99 timing; temporal holdout
-MHSOC_16,Unverified Day-99 timing; temporal holdout
-MHSOC_17,Unverified Day-99 timing; temporal holdout
-MHSOC_18,Unverified Day-99 timing; temporal holdout
-MHSOC_19,Unverified Day-99 timing; temporal holdout
-MHSOC_2,Unverified Day-99 timing; temporal holdout
-MHSOC_20,Unverified Day-99 timing; temporal holdout
-MHSOC_21,Unverified Day-99 timing; temporal holdout
-MHSOC_22,Unverified Day-99 timing; temporal holdout
-MHSOC_23,Unverified Day-99 timing; temporal holdout
-MHSOC_24,Unverified Day-99 timing; temporal holdout
-MHSOC_3,Unverified Day-99 timing; temporal holdout
-MHSOC_4,Unverified Day-99 timing; temporal holdout
-MHSOC_5,Unverified Day-99 timing; temporal holdout
-MHSOC_6,Unverified Day-99 timing; temporal holdout
-MHSOC_7,Unverified Day-99 timing; temporal holdout
-MHSOC_8,Unverified Day-99 timing; temporal holdout
-MHSOC_9,Unverified Day-99 timing; temporal holdout
-SAECOUNT,Unverified Day-99 timing; temporal holdout
-SAEHLG_1,Unverified Day-99 timing; temporal holdout
-SAEHLG_10,Unverified Day-99 timing; temporal holdout
-SAEHLG_11,Unverified Day-99 timing; temporal holdout
-SAEHLG_12,Unverified Day-99 timing; temporal holdout
-SAEHLG_14,Unverified Day-99 timing; temporal holdout
-SAEHLG_15,Unverified Day-99 timing; temporal holdout
-SAEHLG_16,Unverified Day-99 timing; temporal holdout
-SAEHLG_17,Unverified Day-99 timing; temporal holdout
-SAEHLG_18,Unverified Day-99 timing; temporal holdout
-SAEHLG_19,Unverified Day-99 timing; temporal holdout
-SAEHLG_2,Unverified Day-99 timing; temporal holdout
-SAEHLG_20,Unverified Day-99 timing; temporal holdout
-SAEHLG_21,Unverified Day-99 timing; temporal holdout
-SAEHLG_23,Unverified Day-99 timing; temporal holdout
-SAEHLG_24,Unverified Day-99 timing; temporal holdout
-SAEHLG_25,Unverified Day-99 timing; temporal holdout
-SAEHLG_26,Unverified Day-99 timing; temporal holdout
-SAEHLG_27,Unverified Day-99 timing; temporal holdout
-SAEHLG_28,Unverified Day-99 timing; temporal holdout
-SAEHLG_29,Unverified Day-99 timing; temporal holdout
-SAEHLG_3,Unverified Day-99 timing; temporal holdout
-SAEHLG_30,Unverified Day-99 timing; temporal holdout
-SAEHLG_31,Unverified Day-99 timing; temporal holdout
-SAEHLG_32,Unverified Day-99 timing; temporal holdout
-SAEHLG_33,Unverified Day-99 timing; temporal holdout
-SAEHLG_34,Unverified Day-99 timing; temporal holdout
-SAEHLG_35,Unverified Day-99 timing; temporal holdout
-SAEHLG_36,Unverified Day-99 timing; temporal holdout
-SAEHLG_37,Unverified Day-99 timing; temporal holdout
-SAEHLG_38,Unverified Day-99 timing; temporal holdout
-SAEHLG_39,Unverified Day-99 timing; temporal holdout
-SAEHLG_4,Unverified Day-99 timing; temporal holdout
-SAEHLG_40,Unverified Day-99 timing; temporal holdout
-SAEHLG_41,Unverified Day-99 timing; temporal holdout
-SAEHLG_5,Unverified Day-99 timing; temporal holdout
-SAEHLG_6,Unverified Day-99 timing; temporal holdout
-SAEHLG_7,Unverified Day-99 timing; temporal holdout
-SAEHLG_8,Unverified Day-99 timing; temporal holdout
-SAEHLG_9,Unverified Day-99 timing; temporal holdout
-SAESOC_1,Unverified Day-99 timing; temporal holdout
-SAESOC_10,Unverified Day-99 timing; temporal holdout
-SAESOC_11,Unverified Day-99 timing; temporal holdout
-SAESOC_12,Unverified Day-99 timing; temporal holdout
-SAESOC_13,Unverified Day-99 timing; temporal holdout
-SAESOC_14,Unverified Day-99 timing; temporal holdout
-SAESOC_15,Unverified Day-99 timing; temporal holdout
-SAESOC_16,Unverified Day-99 timing; temporal holdout
-SAESOC_17,Unverified Day-99 timing; temporal holdout
-SAESOC_2,Unverified Day-99 timing; temporal holdout
-SAESOC_3,Unverified Day-99 timing; temporal holdout
-SAESOC_4,Unverified Day-99 timing; temporal holdout
-SAESOC_5,Unverified Day-99 timing; temporal holdout
-SAESOC_6,Unverified Day-99 timing; temporal holdout
-SAESOC_7,Unverified Day-99 timing; temporal holdout
-SAESOC_8,Unverified Day-99 timing; temporal holdout
-SAESOC_9,Unverified Day-99 timing; temporal holdout
-STAGEINITDAY,Unverified Day-99 timing; temporal holdout
+CMATC_10,Notebook 05 safe_feature_exclusions.csv
+CMATC_11,Notebook 05 safe_feature_exclusions.csv
+CMATC_13,Notebook 05 safe_feature_exclusions.csv
+CMATC_14,Notebook 05 safe_feature_exclusions.csv
+CMATC_15,Notebook 05 safe_feature_exclusions.csv
+CMATC_16,Notebook 05 safe_feature_exclusions.csv
+CMATC_18,Notebook 05 safe_feature_exclusions.csv
+CMATC_19,Notebook 05 safe_feature_exclusions.csv
+CMATC_22,Notebook 05 safe_feature_exclusions.csv
+CMATC_24,Notebook 05 safe_feature_exclusions.csv
+CMATC_25,Notebook 05 safe_feature_exclusions.csv
+CMATC_27,Notebook 05 safe_feature_exclusions.csv
+CMATC_28,Notebook 05 safe_feature_exclusions.csv
+CMATC_29,Notebook 05 safe_feature_exclusions.csv
+CMATC_30,Notebook 05 safe_feature_exclusions.csv
+CMATC_31,Notebook 05 safe_feature_exclusions.csv
+CMATC_32,Notebook 05 safe_feature_exclusions.csv
+CMATC_33,Notebook 05 safe_feature_exclusions.csv
+CMATC_34,Notebook 05 safe_feature_exclusions.csv
+CMATC_35,Notebook 05 safe_feature_exclusions.csv
+CMATC_38,Notebook 05 safe_feature_exclusions.csv
+CMATC_39,Notebook 05 safe_feature_exclusions.csv
+CMATC_4,Notebook 05 safe_feature_exclusions.csv
+CMATC_41,Notebook 05 safe_feature_exclusions.csv
+CMATC_42,Notebook 05 safe_feature_exclusions.csv
+CMATC_43,Notebook 05 safe_feature_exclusions.csv
+CMATC_44,Notebook 05 safe_feature_exclusions.csv
+CMATC_45,Notebook 05 safe_feature_exclusions.csv
+CMATC_46,Notebook 05 safe_feature_exclusions.csv
+CMATC_47,Notebook 05 safe_feature_exclusions.csv
+CMATC_48,Notebook 05 safe_feature_exclusions.csv
+CMATC_49,Notebook 05 safe_feature_exclusions.csv
+CMATC_5,Notebook 05 safe_feature_exclusions.csv
+CMATC_50,Notebook 05 safe_feature_exclusions.csv
+CMATC_51,Notebook 05 safe_feature_exclusions.csv
+CMATC_52,Notebook 05 safe_feature_exclusions.csv
+CMATC_53,Notebook 05 safe_feature_exclusions.csv
+CMATC_54,Notebook 05 safe_feature_exclusions.csv
+CMATC_55,Notebook 05 safe_feature_exclusions.csv
+CMATC_56,Notebook 05 safe_feature_exclusions.csv
+CMATC_58,Notebook 05 safe_feature_exclusions.csv
+CMATC_6,Notebook 05 safe_feature_exclusions.csv
+CMATC_60,Notebook 05 safe_feature_exclusions.csv
+CMATC_61,Notebook 05 safe_feature_exclusions.csv
+CMATC_63,Notebook 05 safe_feature_exclusions.csv
+CMATC_64,Notebook 05 safe_feature_exclusions.csv
+CMATC_66,Notebook 05 safe_feature_exclusions.csv
+CMATC_67,Notebook 05 safe_feature_exclusions.csv
+CMATC_68,Notebook 05 safe_feature_exclusions.csv
+CMATC_69,Notebook 05 safe_feature_exclusions.csv
+CMATC_7,Notebook 05 safe_feature_exclusions.csv
+CMATC_70,Notebook 05 safe_feature_exclusions.csv
+CMATC_8,Notebook 05 safe_feature_exclusions.csv
+CMATC_9,Notebook 05 safe_feature_exclusions.csv
+CTCHLG_2,Notebook 05 safe_feature_exclusions.csv
+ECG_PRINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+ECG_QRSINTERV_STD,Notebook 05 safe_feature_exclusions.csv
+ECG_QTINTERCAT_COUNT,Notebook 05 safe_feature_exclusions.csv
+MHHLG_23,Notebook 05 safe_feature_exclusions.csv
+PTMED_ONGOING_AT_CUTOFF,Notebook 05 safe_feature_exclusions.csv
+QS1_SCORE2_COUNT,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_END_MISSING,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_INVALID_INTERVALS,Notebook 05 safe_feature_exclusions.csv
+RADIO_HIST_START_MISSING,Notebook 05 safe_feature_exclusions.csv
+RADIO_ONGOING_AT_CUTOFF,Notebook 05 safe_feature_exclusions.csv
+SAEHLG_3,Notebook 05 safe_feature_exclusions.csv
+SAEHLG_37,Notebook 05 safe_feature_exclusions.csv
+VS_HEIGHT_LAST,Notebook 05 safe_feature_exclusions.csv
+VS_HEIGHT_MAX,Notebook 05 safe_feature_exclusions.csv
+VS_PULSE_PRESSURE_COUNT,Notebook 05 safe_feature_exclusions.csv
+VS_SYSBP_COUNT,Notebook 05 safe_feature_exclusions.csv
+STUDYTYPE,No variation in labeled training data
+SAEHLG_10,No variation in labeled training data
+SAEHLG_29,No variation in labeled training data
+CMATC_2,No variation in labeled training data
+CMATC_3,No variation in labeled training data
+THERAPY5,No variation in labeled training data
 VS_HEIGHT_STD,No variation in labeled training data
 PTMED_START_MISSING,No variation in labeled training data
-PTMED_ONGOING_AT_CUTOFF,No variation in labeled training data
 RADIO_START_MISSING,No variation in labeled training data
-RADIO_ONGOING_AT_CUTOFF,No variation in labeled training data
-RADIO_HIST_START_MISSING,No variation in labeled training data
