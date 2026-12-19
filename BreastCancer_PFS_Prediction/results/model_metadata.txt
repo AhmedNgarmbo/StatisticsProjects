@@ -1,0 +1,12 @@
+NOVARTIS PFS PREDICTION — MODEL METADATA
+----------------------------------------
+Model: Regularized Cox Proportional Hazards
+Landmark day: 99
+Training patients: 1146
+Predictors: 441
+Penalizer: 0.1
+Validation C-index: 0.6126
+RSF validation C-index: 0.5992
+Validation domain: Study Type 2 only
+Study Type 1: Unvalidated
+Test patients: 6
