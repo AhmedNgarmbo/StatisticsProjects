@@ -1,5 +1,4 @@
 feature,train_unique_including_missing,test_unique_including_missing,most_common_share_train
-STUDYTYPE,1,2,1.0
 CMATC_2,1,2,1.0
 CMATC_3,1,2,1.0
 CMATC_4,1,1,1.0

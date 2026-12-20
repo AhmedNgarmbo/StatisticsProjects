@@ -1,0 +1,3 @@
+feature,missing_entirely_train,missing_entirely_test
+ECG_PRINTERV_STD,False,True
+ECG_QRSINTERV_STD,False,True

@@ -1,9 +1,10 @@
 feature_family,required_source_level_check,status,working_cutoff_day
-VS,Confirm every included observation day is <= cutoff; verify FIRST/LAST/MIN/MAX/MEAN calculations.,NOT_VERIFIED,99
-ECOG,Confirm all included assessment dates are <= cutoff; verify baseline and last-score definitions.,NOT_VERIFIED,99
-ECG,Confirm all included ECG dates are <= cutoff; inspect repeated measures and summary windows.,NOT_VERIFIED,99
-QS1/QS2,Confirm questionnaire dates and score availability are <= cutoff.,NOT_VERIFIED,99
-PriorMED,Check medication start/end dates and ensure duration/ongoing indicators do not use post-cutoff information.,NOT_VERIFIED,99
-PriorRAD,Check radiation start/end dates and ensure ongoing/new-treatment summaries respect cutoff.,NOT_VERIFIED,99
-PriorSUR,Verify surgery dates and any derived intervals are available by cutoff.,NOT_VERIFIED,99
+VS,Confirm every included observation day is <= cutoff; verify FIRST/LAST/MIN/MAX/MEAN calculations.,VERIFIED_DAY99_WITH_HANDLING,99
+ECOG,Confirm all included assessment dates are <= cutoff; verify baseline and last-score definitions.,VERIFIED_DAY99_WITH_HANDLING,99
+ECG,Confirm all included ECG dates are <= cutoff; inspect repeated measures and summary windows.,VERIFIED_DAY99_WITH_HANDLING,99
+QS1/QS2,Confirm questionnaire dates and score availability are <= cutoff.,VERIFIED_DAY99_WITH_HANDLING,99
+PriorMED,Check medication start/end dates and ensure duration/ongoing indicators do not use post-cutoff information.,VERIFIED_DAY99_WITH_HANDLING,99
+PriorRAD,Check radiation start/end dates and ensure ongoing/new-treatment summaries respect cutoff.,VERIFIED_DAY99_WITH_HANDLING,99
+PriorSUR,Verify surgery dates and any derived intervals are available by cutoff.,VERIFIED_DAY99_WITH_HANDLING,99
 Baseline/main table,Use the data dictionary to confirm each variable's collection timing and definition.,NOT_VERIFIED,99
+SAE/CTC/Medical history/Therapy,"Verify event dates, assessment windows, and whether recorded information was available by Day 99.",NOT_VERIFIED,99

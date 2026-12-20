@@ -1,0 +1,4 @@
+feature,train_unique_including_missing,test_unique_including_missing,most_common_share_train,recommended_action
+CMATC_2,1,2,1.0,REVIEW_BEFORE_EXCLUSION
+CMATC_3,1,2,1.0,REVIEW_BEFORE_EXCLUSION
+THERAPY5,1,2,1.0,REVIEW_BEFORE_EXCLUSION
