@@ -1,0 +1,445 @@
+Feature,Selection_Count,Selection_Percentage,Mean_Rank,Mean_Rank_When_Selected,Median_Rank_When_Selected,Stability_Category
+METALOC4,5,100.0,2.8,2.8,1.0,Very stable: selected in all folds
+STAGEBSL,5,100.0,3.4,3.4,3.0,Very stable: selected in all folds
+PTMEDBRESP_2_COUNT,5,100.0,4.6,4.6,4.0,Very stable: selected in all folds
+META,5,100.0,4.8,4.8,4.0,Very stable: selected in all folds
+CMATC_37,5,100.0,5.0,5.0,3.0,Very stable: selected in all folds
+AGEGROUP,5,100.0,5.6,5.6,5.0,Very stable: selected in all folds
+ECOG_STD,5,100.0,7.4,7.4,6.0,Very stable: selected in all folds
+PTMEDREAS_1_COUNT,5,100.0,7.8,7.8,8.0,Very stable: selected in all folds
+ECG_RRINTERV_MEAN,5,100.0,14.4,14.4,10.0,Very stable: selected in all folds
+ECG_RRINTERV_MIN,5,100.0,14.4,14.4,16.0,Very stable: selected in all folds
+MISSING__RECSTATUS3,5,100.0,19.4,19.4,12.0,Very stable: selected in all folds
+MISSING__STAGEINIT,5,100.0,19.8,19.8,17.0,Very stable: selected in all folds
+PTMEDSET_2_COUNT,5,100.0,20.8,20.8,20.0,Very stable: selected in all folds
+PTMEDBRESP_4_COUNT,5,100.0,21.6,21.6,22.0,Very stable: selected in all folds
+MISSING__PTMED_RECORDS,5,100.0,22.6,22.6,16.0,Very stable: selected in all folds
+RAD_LAST_START,5,100.0,22.8,22.8,19.0,Very stable: selected in all folds
+RAD_FIRST_START,5,100.0,23.4,23.4,18.0,Very stable: selected in all folds
+ECG_RRINTERV_MAX,5,100.0,23.4,23.4,19.0,Very stable: selected in all folds
+ECG_EGHEARTRAT_MAX,5,100.0,26.8,26.8,26.0,Very stable: selected in all folds
+MISSING__PTMED_DURATION_MEAN,5,100.0,28.0,28.0,25.0,Very stable: selected in all folds
+ECG_RRINTERV_LAST,5,100.0,33.6,33.6,19.0,Very stable: selected in all folds
+RECSTATUS2,5,100.0,33.8,33.8,25.0,Very stable: selected in all folds
+VS_HRTRATE_MAX,5,100.0,37.4,37.4,41.0,Very stable: selected in all folds
+VS_HRTRATE_LAST,5,100.0,38.8,38.8,37.0,Very stable: selected in all folds
+MHHLG_6,5,100.0,39.2,39.2,28.0,Very stable: selected in all folds
+ECG_EGHEARTRAT_MEAN,5,100.0,42.4,42.4,42.0,Very stable: selected in all folds
+MHHLG_15,5,100.0,43.0,43.0,46.0,Very stable: selected in all folds
+PTMEDNAM_2_COUNT,5,100.0,44.4,44.4,50.0,Very stable: selected in all folds
+VS_HRTRATE_MEAN,5,100.0,46.4,46.4,44.0,Very stable: selected in all folds
+MHHLG_10,4,80.0,37.6,37.6,34.0,Highly stable: selected in 4 folds
+MISSING__RECSTATUS2,4,80.0,37.6,37.6,23.0,Highly stable: selected in 4 folds
+ECG_EGHEARTRAT_COUNT,4,80.0,43.8,43.8,30.0,Highly stable: selected in 4 folds
+CMATC_12,4,80.0,44.6,44.6,31.0,Highly stable: selected in 4 folds
+VS_PULSE_PRESSURE_MIN,4,80.0,44.6,44.6,24.0,Highly stable: selected in 4 folds
+QS2_SCORE5_FIRST,4,80.0,46.6,46.6,30.0,Highly stable: selected in 4 folds
+PTMED_UNIQUE_CATEGORIES,4,80.0,50.6,50.6,40.0,Highly stable: selected in 4 folds
+MHSOC_5,4,80.0,50.6,50.6,48.0,Highly stable: selected in 4 folds
+MISSING__META,4,80.0,51.0,51.0,46.0,Highly stable: selected in 4 folds
+ECG_N_RECORDS,4,80.0,51.0,51.0,30.0,Highly stable: selected in 4 folds
+SUR_LAST_DAY,4,80.0,53.4,53.4,39.0,Highly stable: selected in 4 folds
+MISSING__RECSTATUS1,4,80.0,55.8,55.8,45.0,Highly stable: selected in 4 folds
+CMCOUNT,4,80.0,63.0,63.0,46.0,Highly stable: selected in 4 folds
+STAGEINIT,4,80.0,63.6,63.6,58.0,Highly stable: selected in 4 folds
+ECOG_LAST_DAY,4,80.0,65.6,65.6,60.0,Highly stable: selected in 4 folds
+CTCHLG_5,4,80.0,82.0,82.0,59.0,Highly stable: selected in 4 folds
+VS_PULSE_PRESSURE_MEAN,3,60.0,57.2,57.2,45.0,Moderately stable: selected in 3 folds
+ECG_QTINTERCAT_N1,3,60.0,58.4,58.4,39.0,Moderately stable: selected in 3 folds
+MHSOC_11,3,60.0,59.0,59.0,55.0,Moderately stable: selected in 3 folds
+CMATC_62,3,60.0,63.0,63.0,60.0,Moderately stable: selected in 3 folds
+ECG_QTINTERV_MIN,3,60.0,63.2,63.2,62.0,Moderately stable: selected in 3 folds
+METALOC3,3,60.0,63.6,63.6,56.0,Moderately stable: selected in 3 folds
+ETHNIC,3,60.0,66.6,66.6,52.0,Moderately stable: selected in 3 folds
+ECG_QRSINTERV_COUNT,3,60.0,69.2,69.2,41.0,Moderately stable: selected in 3 folds
+ECOG_N_SCORE_1,3,60.0,70.4,70.4,71.0,Moderately stable: selected in 3 folds
+MHHLG_1,3,60.0,73.2,73.2,71.0,Moderately stable: selected in 3 folds
+MHHLG_3,3,60.0,73.4,73.4,57.0,Moderately stable: selected in 3 folds
+VS_PULSE_PRESSURE_LAST,3,60.0,77.2,77.2,56.0,Moderately stable: selected in 3 folds
+MISSING__RAD_DURATION_MEAN,3,60.0,78.2,78.2,65.0,Moderately stable: selected in 3 folds
+CMATC_57,3,60.0,80.8,80.8,61.0,Moderately stable: selected in 3 folds
+MISSING__RAD_RECORDS,3,60.0,81.8,81.8,75.0,Moderately stable: selected in 3 folds
+ECG_LAST_DAY,3,60.0,82.0,82.0,74.0,Moderately stable: selected in 3 folds
+MHSOC_3,3,60.0,82.6,82.6,66.0,Moderately stable: selected in 3 folds
+RAD_DURATION_MAX,3,60.0,86.6,86.6,37.0,Moderately stable: selected in 3 folds
+PTMEDSET_3_COUNT,3,60.0,87.2,87.2,61.0,Moderately stable: selected in 3 folds
+ECG_PRINTERV_COUNT,3,60.0,87.2,87.2,63.0,Moderately stable: selected in 3 folds
+QS2_SCORE5_LAST,3,60.0,88.8,88.8,51.0,Moderately stable: selected in 3 folds
+VS_HRTRATE_MIN,3,60.0,90.6,90.6,62.0,Moderately stable: selected in 3 folds
+RAD_DURATION_TOTAL,3,60.0,94.6,94.6,61.0,Moderately stable: selected in 3 folds
+CTCHLG_10,3,60.0,120.8,120.8,72.0,Moderately stable: selected in 3 folds
+RAD_DURATION_MEAN,3,60.0,137.6,137.6,74.0,Moderately stable: selected in 3 folds
+ECG_EGHEARTRAT_LAST,2,40.0,74.0,74.0,79.0,Low stability: selected in 2 folds
+MISSING__STAGEBSL,2,40.0,75.2,75.2,78.0,Low stability: selected in 2 folds
+VS_PULSE_PRESSURE_MAX,2,40.0,79.4,79.4,78.0,Low stability: selected in 2 folds
+ECG_QTINTERCAT_N3,2,40.0,93.2,93.2,96.0,Low stability: selected in 2 folds
+SUR_RESIDIS_UNIQUE,2,40.0,96.8,96.8,83.0,Low stability: selected in 2 folds
+ECOG_MAX,2,40.0,100.4,100.4,78.0,Low stability: selected in 2 folds
+MHSOC_24,2,40.0,102.0,102.0,104.0,Low stability: selected in 2 folds
+ECG_PRINTERV_MEAN,2,40.0,102.8,102.8,90.0,Low stability: selected in 2 folds
+VS_HRTRATE_COUNT,2,40.0,103.6,103.6,84.0,Low stability: selected in 2 folds
+MISSING__AEACNRIB,2,40.0,106.8,106.8,88.0,Low stability: selected in 2 folds
+SUR_FIRST_DAY,2,40.0,109.8,109.8,92.0,Low stability: selected in 2 folds
+ECG_QRSINTERV_MIN,2,40.0,114.0,114.0,101.0,Low stability: selected in 2 folds
+VS_PULSE_PRESSURE_BASELINE,2,40.0,115.4,115.4,106.0,Low stability: selected in 2 folds
+ECG_PRINTERV_MAX,2,40.0,116.8,116.8,77.0,Low stability: selected in 2 folds
+PTMEDNAM_5_COUNT,2,40.0,120.8,120.8,92.0,Low stability: selected in 2 folds
+METALOC2,2,40.0,123.2,123.2,114.0,Low stability: selected in 2 folds
+MHSOC_9,2,40.0,125.4,125.4,90.0,Low stability: selected in 2 folds
+ECG_PRINTERV_MIN,2,40.0,126.2,126.2,80.0,Low stability: selected in 2 folds
+PTMED_DURATION_MAX,2,40.0,138.8,138.8,150.0,Low stability: selected in 2 folds
+ECG_QTINTERV_MEAN,2,40.0,155.6,155.6,177.0,Low stability: selected in 2 folds
+MHSOC_4,2,40.0,164.0,164.0,88.0,Low stability: selected in 2 folds
+QS1_SCORE2_LAST,2,40.0,166.8,166.8,112.0,Low stability: selected in 2 folds
+ECG_QTCFTIME_MAX,2,40.0,183.8,183.8,122.0,Low stability: selected in 2 folds
+ECG_EGHEARTRAT_MIN,1,20.0,79.4,79.4,89.0,Unstable: selected in 1 fold
+SAEHLG_21,1,20.0,98.4,98.4,108.0,Unstable: selected in 1 fold
+SUR_RESIDIS_0_COUNT,1,20.0,99.2,99.2,99.0,Unstable: selected in 1 fold
+MHHLG_59,1,20.0,104.0,104.0,97.0,Unstable: selected in 1 fold
+PTMED_DURATION_MEAN,1,20.0,115.0,115.0,106.0,Unstable: selected in 1 fold
+VS_BMI_LAST,1,20.0,117.8,117.8,141.0,Unstable: selected in 1 fold
+METALOC6,1,20.0,119.8,119.8,139.0,Unstable: selected in 1 fold
+VS_BMI_MAX,1,20.0,120.4,120.4,134.0,Unstable: selected in 1 fold
+PTMEDBRESP_1_COUNT,1,20.0,121.0,121.0,87.0,Unstable: selected in 1 fold
+VS_BMI_MEAN,1,20.0,124.0,124.0,146.0,Unstable: selected in 1 fold
+RAD_DURATION_MIN,1,20.0,133.0,133.0,89.0,Unstable: selected in 1 fold
+MHSOC_8,1,20.0,142.8,142.8,165.0,Unstable: selected in 1 fold
+VS_BMI_MIN,1,20.0,142.8,142.8,162.0,Unstable: selected in 1 fold
+MHSOC_20,1,20.0,145.0,145.0,146.0,Unstable: selected in 1 fold
+VS_WEIGHT_COUNT,1,20.0,146.4,146.4,123.0,Unstable: selected in 1 fold
+CTCSOC_2,1,20.0,147.6,147.6,153.0,Unstable: selected in 1 fold
+MHSOC_7,1,20.0,148.6,148.6,154.0,Unstable: selected in 1 fold
+MHHLG_66,1,20.0,152.2,152.2,163.0,Unstable: selected in 1 fold
+PTMED_END_MISSING,1,20.0,157.8,157.8,183.0,Unstable: selected in 1 fold
+MHHLG_29,1,20.0,158.8,158.8,153.0,Unstable: selected in 1 fold
+VS_BMI_COUNT,1,20.0,158.8,158.8,135.0,Unstable: selected in 1 fold
+SAESOC_17,1,20.0,160.8,160.8,181.0,Unstable: selected in 1 fold
+ECOG_LAST,1,20.0,162.0,162.0,126.0,Unstable: selected in 1 fold
+ECG_QTINTERV_LAST,1,20.0,174.6,174.6,210.0,Unstable: selected in 1 fold
+ECG_QRSINTERV_MEAN,1,20.0,177.2,177.2,179.0,Unstable: selected in 1 fold
+VS_BMI_BASELINE,1,20.0,179.0,179.0,212.0,Unstable: selected in 1 fold
+MHHLG_41,1,20.0,179.6,179.6,232.0,Unstable: selected in 1 fold
+QS1_SCORE1_LAST,1,20.0,183.6,183.6,142.0,Unstable: selected in 1 fold
+ECG_QRSINTERV_LAST,1,20.0,184.2,184.2,124.0,Unstable: selected in 1 fold
+MHHLG_53,1,20.0,189.8,189.8,130.0,Unstable: selected in 1 fold
+QS1_SCORE1_COUNT,1,20.0,194.8,194.8,214.0,Unstable: selected in 1 fold
+VS_SYSBP_MIN,1,20.0,198.0,198.0,211.0,Unstable: selected in 1 fold
+ECG_RRINTERV_STD,1,20.0,202.2,202.2,192.0,Unstable: selected in 1 fold
+ECG_QTCFTIME_MEAN,1,20.0,208.4,208.4,136.0,Unstable: selected in 1 fold
+VS_HRTRATE_BASELINE,1,20.0,211.0,211.0,257.0,Unstable: selected in 1 fold
+MHHLG_20,1,20.0,212.8,212.8,145.0,Unstable: selected in 1 fold
+MHHLG_13,1,20.0,218.2,218.2,268.0,Unstable: selected in 1 fold
+MHSOC_15,1,20.0,225.4,225.4,185.0,Unstable: selected in 1 fold
+MHHLG_28,1,20.0,225.8,225.8,253.0,Unstable: selected in 1 fold
+QS1_SCORE1_MAX,1,20.0,230.6,230.6,186.0,Unstable: selected in 1 fold
+MHSOC_10,1,20.0,232.4,232.4,185.0,Unstable: selected in 1 fold
+VS_SYSBP_MAX,1,20.0,232.8,232.8,258.0,Unstable: selected in 1 fold
+ECG_QRSINTERV_MAX,1,20.0,250.2,250.2,261.0,Unstable: selected in 1 fold
+SAESOC_3,1,20.0,256.0,256.0,215.0,Unstable: selected in 1 fold
+CTCSOC_5,1,20.0,293.4,293.4,351.0,Unstable: selected in 1 fold
+CTCHLG_19,0,0.0,258.6,,,Never selected
+RAD_INVALID_INTERVALS,0,0.0,219.75,,,Never selected
+SAEHLG_36,0,0.0,187.5,,,Never selected
+SAEHLG_32,0,0.0,215.75,,,Never selected
+SAEHLG_38,0,0.0,187.5,,,Never selected
+CTCHLG_17,0,0.0,212.5,,,Never selected
+MHHLG_58,0,0.0,332.6,,,Never selected
+SAEHLG_9,0,0.0,337.0,,,Never selected
+MISSING__LOC,0,0.0,142.2,,,Never selected
+SAEHLG_39,0,0.0,140.8,,,Never selected
+SAEHLG_41,0,0.0,168.4,,,Never selected
+SAEHLG_33,0,0.0,336.6,,,Never selected
+SAEHLG_5,0,0.0,327.2,,,Never selected
+SAEHLG_19,0,0.0,217.75,,,Never selected
+PTMED_INVALID_INTERVALS,0,0.0,355.4,,,Never selected
+SAEHLG_30,0,0.0,246.6,,,Never selected
+SAEHLG_26,0,0.0,217.75,,,Never selected
+SAEHLG_1,0,0.0,366.8,,,Never selected
+SUR_RESIDIS_MISSING,0,0.0,342.8,,,Never selected
+MHHLG_39,0,0.0,212.5,,,Never selected
+MHHLG_42,0,0.0,165.4,,,Never selected
+CTCHLG_3,0,0.0,189.5,,,Never selected
+CTCSOC_4,0,0.0,318.6,,,Never selected
+SUR_CONFLICTING_DATE_GROUPS,0,0.0,356.4,,,Never selected
+SAEHLG_2,0,0.0,187.5,,,Never selected
+HISTGRAD,0,0.0,230.6,,,Never selected
+MHHLG_45,0,0.0,325.4,,,Never selected
+PTMED_START_MISSING,0,0.0,340.4,,,Never selected
+MHHLG_5,0,0.0,335.6,,,Never selected
+MHHLG_55,0,0.0,324.8,,,Never selected
+MHHLG_43,0,0.0,141.8,,,Never selected
+CTCHLG_16,0,0.0,130.4,,,Never selected
+MHHLG_21,0,0.0,138.4,,,Never selected
+MHHLG_38,0,0.0,197.0,,,Never selected
+SAEHLG_40,0,0.0,302.0,,,Never selected
+ECG_QTINTERCAT_MODE,0,0.0,377.0,,,Never selected
+ECG_PRINTERV_STD,0,0.0,202.4,,,Never selected
+MHHLG_8,0,0.0,363.4,,,Never selected
+MHHLG_18,0,0.0,285.8,,,Never selected
+MHHLG_51,0,0.0,281.8,,,Never selected
+MHHLG_54,0,0.0,347.6,,,Never selected
+SUR_RESIDIS_98_COUNT,0,0.0,211.0,,,Never selected
+MISSING__MENOSTAT,0,0.0,375.8,,,Never selected
+RECSTATUS3,0,0.0,228.0,,,Never selected
+MHSOC_16,0,0.0,328.8,,,Never selected
+CTCHLG_24,0,0.0,280.2,,,Never selected
+MHHLG_32,0,0.0,372.6,,,Never selected
+MHSOC_13,0,0.0,166.6,,,Never selected
+MISSING__VS_N_RECORDS,0,0.0,321.0,,,Never selected
+QS2_FIRST_DAY,0,0.0,309.8,,,Never selected
+MENOSTAT,0,0.0,269.8,,,Never selected
+QS1_SCORE1_STD,0,0.0,349.4,,,Never selected
+MHHLG_49,0,0.0,265.2,,,Never selected
+CTCHLG_9,0,0.0,327.2,,,Never selected
+ECOG_N_SCORE_2,0,0.0,285.8,,,Never selected
+SAESOC_9,0,0.0,252.2,,,Never selected
+LOC,0,0.0,284.2,,,Never selected
+VS_DIABP_MAX,0,0.0,262.0,,,Never selected
+ECG_FIRST_DAY,0,0.0,366.4,,,Never selected
+MHHLG_67,0,0.0,271.2,,,Never selected
+QS2_SCORE5_STD,0,0.0,288.0,,,Never selected
+MHHLG_48,0,0.0,326.4,,,Never selected
+MHHLG_24,0,0.0,168.4,,,Never selected
+MHHLG_11,0,0.0,122.6,,,Never selected
+CTCHLG_14,0,0.0,185.2,,,Never selected
+SAEHLG_7,0,0.0,242.8,,,Never selected
+METALOC1,0,0.0,323.6,,,Never selected
+ECOG_N_SCORE_4,0,0.0,170.2,,,Never selected
+CMATC_23,0,0.0,328.6,,,Never selected
+ECG_QRSINTERV_STD,0,0.0,363.8,,,Never selected
+RAD_LOC_4_COUNT,0,0.0,152.6,,,Never selected
+VS_PULSE_PRESSURE_STD,0,0.0,288.8,,,Never selected
+MHHLG_22,0,0.0,197.2,,,Never selected
+MHHLG_31,0,0.0,370.2,,,Never selected
+MHHLG_47,0,0.0,341.2,,,Never selected
+THERAPY3,0,0.0,293.4,,,Never selected
+VS_FIRST_DAY,0,0.0,316.8,,,Never selected
+QS2_SCORE4_MAX,0,0.0,328.0,,,Never selected
+RAD_LOC_6_COUNT,0,0.0,293.4,,,Never selected
+CTCHLG_21,0,0.0,259.0,,,Never selected
+MHHLG_71,0,0.0,251.6,,,Never selected
+MHHLG_9,0,0.0,216.0,,,Never selected
+MHHLG_63,0,0.0,204.0,,,Never selected
+MHHLG_46,0,0.0,297.2,,,Never selected
+CTCHLG_15,0,0.0,330.6,,,Never selected
+CTCHLG_11,0,0.0,222.6,,,Never selected
+MHHLG_65,0,0.0,350.2,,,Never selected
+MHHLG_16,0,0.0,351.2,,,Never selected
+METALOC5,0,0.0,348.2,,,Never selected
+MISSING__ECG_RRINTERV_MEAN,0,0.0,293.2,,,Never selected
+MISSING__HISTGRAD,0,0.0,214.4,,,Never selected
+VS_HEIGHT_MEAN,0,0.0,234.6,,,Never selected
+MHHLG_19,0,0.0,289.8,,,Never selected
+SUR_RESIDIS_1_COUNT,0,0.0,317.8,,,Never selected
+ECOG_FIRST_DAY,0,0.0,252.6,,,Never selected
+SAEHLG_31,0,0.0,356.8,,,Never selected
+PTMEDBRESP_3_COUNT,0,0.0,340.0,,,Never selected
+CTCHLG_12,0,0.0,169.0,,,Never selected
+PTMEDNAM_3_COUNT,0,0.0,238.0,,,Never selected
+CTCHLG_18,0,0.0,155.2,,,Never selected
+MHHLG_17,0,0.0,191.6,,,Never selected
+MHHLG_12,0,0.0,298.8,,,Never selected
+MHSOC_14,0,0.0,290.6,,,Never selected
+MHHLG_62,0,0.0,315.8,,,Never selected
+QS1_LAST_DAY,0,0.0,255.8,,,Never selected
+MHHLG_52,0,0.0,289.0,,,Never selected
+MHHLG_61,0,0.0,261.8,,,Never selected
+RECSTATUS1,0,0.0,338.8,,,Never selected
+PTMED_END_ON_OR_AFTER_BASELINE,0,0.0,107.8,,,Never selected
+VS_BMI_STD,0,0.0,291.4,,,Never selected
+THERAPY4,0,0.0,178.0,,,Never selected
+RAD_SET_1_COUNT,0,0.0,345.8,,,Never selected
+QS1_SCORE3_STD,0,0.0,274.8,,,Never selected
+MHHLG_2,0,0.0,333.6,,,Never selected
+PTMEDNAM_1_COUNT,0,0.0,329.2,,,Never selected
+SAEHLG_12,0,0.0,285.0,,,Never selected
+RAD_END_MISSING,0,0.0,288.6,,,Never selected
+MHHLG_60,0,0.0,305.6,,,Never selected
+MISSING__ECOG_N_RECORDS,0,0.0,349.6,,,Never selected
+CMATC_40,0,0.0,220.0,,,Never selected
+ECG_QTCFTIME_MIN,0,0.0,317.6,,,Never selected
+MHHLG_30,0,0.0,303.2,,,Never selected
+CMATC_17,0,0.0,344.8,,,Never selected
+MHHLG_44,0,0.0,329.2,,,Never selected
+MHHLG_69,0,0.0,261.6,,,Never selected
+THERAPY1,0,0.0,171.2,,,Never selected
+MHHLG_64,0,0.0,325.2,,,Never selected
+CTCSOC_13,0,0.0,258.2,,,Never selected
+SAEHLG_6,0,0.0,331.4,,,Never selected
+MHHLG_70,0,0.0,239.0,,,Never selected
+ECG_QTINTERV_STD,0,0.0,339.2,,,Never selected
+CTCHLG_7,0,0.0,329.8,,,Never selected
+SAEHLG_25,0,0.0,215.75,,,Never selected
+MHHLG_14,0,0.0,232.8,,,Never selected
+MISSING__VS_BMI_BASELINE,0,0.0,319.4,,,Never selected
+MHHLG_4,0,0.0,315.8,,,Never selected
+VS_HRTRATE_STD,0,0.0,235.0,,,Never selected
+MHHLG_56,0,0.0,293.2,,,Never selected
+AEACNRIB,0,0.0,394.2,,,Never selected
+RAD_SET_UNIQUE,0,0.0,275.4,,,Never selected
+PTMEDNAM_4_COUNT,0,0.0,193.0,,,Never selected
+QS1_SCORE1_FIRST,0,0.0,238.4,,,Never selected
+MHHLG_57,0,0.0,334.0,,,Never selected
+MHHLG_68,0,0.0,211.8,,,Never selected
+MHHLG_50,0,0.0,320.2,,,Never selected
+MISSING__QS1_SCORE1_MEAN,0,0.0,167.4,,,Never selected
+PTMED_COMPLETED_REASON_MISSING,0,0.0,369.2,,,Never selected
+RAD_SET_2_COUNT,0,0.0,225.8,,,Never selected
+QS2_SCORE4_STD,0,0.0,198.2,,,Never selected
+CMATC_20,0,0.0,324.0,,,Never selected
+SAEHLG_14,0,0.0,298.2,,,Never selected
+VS_DIABP_STD,0,0.0,376.8,,,Never selected
+MISSING__VS_HRTRATE_MEAN,0,0.0,130.6,,,Never selected
+MHHLG_27,0,0.0,138.0,,,Never selected
+CTCHLG_1,0,0.0,188.8,,,Never selected
+QS1_SCORE2_STD,0,0.0,211.6,,,Never selected
+MISSING__MHSOC_1,0,0.0,353.0,,,Never selected
+SAEHLG_34,0,0.0,376.0,,,Never selected
+CMATC_59,0,0.0,284.4,,,Never selected
+SAEHLG_15,0,0.0,305.2,,,Never selected
+ECG_QTCFTIME_STD,0,0.0,313.4,,,Never selected
+SAEHLG_16,0,0.0,359.4,,,Never selected
+CTCSOC_15,0,0.0,317.8,,,Never selected
+RAD_LOC_3_COUNT,0,0.0,124.4,,,Never selected
+CMATC_26,0,0.0,319.0,,,Never selected
+CTCSOC_17,0,0.0,274.0,,,Never selected
+RAD_LOC_1_COUNT,0,0.0,272.4,,,Never selected
+VS_LAST_DAY,0,0.0,200.8,,,Never selected
+MHHLG_40,0,0.0,366.0,,,Never selected
+CTCHLG_22,0,0.0,254.6,,,Never selected
+SAEHLG_27,0,0.0,322.8,,,Never selected
+MISSING__ECG_PRINTERV_MEAN,0,0.0,313.8,,,Never selected
+MHHLG_33,0,0.0,189.5,,,Never selected
+CTCSOC_9,0,0.0,345.4,,,Never selected
+ECOG_N_SCORE_3,0,0.0,323.4,,,Never selected
+MHHLG_7,0,0.0,407.0,,,Never selected
+MHSOC_6,0,0.0,277.6,,,Never selected
+MISSING__SUR_RECORDS,0,0.0,361.0,,,Never selected
+SAEHLG_28,0,0.0,335.8,,,Never selected
+VS_DIABP_BASELINE,0,0.0,196.2,,,Never selected
+SAEHLG_20,0,0.0,259.8,,,Never selected
+MHHLG_37,0,0.0,331.6,,,Never selected
+ECG_EGHEARTRAT_STD,0,0.0,229.0,,,Never selected
+CTCHLG_8,0,0.0,303.4,,,Never selected
+RAD_START_UNIQUE,0,0.0,273.6,,,Never selected
+MISSING__VS_DIABP_BASELINE,0,0.0,346.0,,,Never selected
+CMATC_1,0,0.0,352.0,,,Never selected
+ECG_QTINTERCAT_N2,0,0.0,344.4,,,Never selected
+CMATC_21,0,0.0,181.6,,,Never selected
+CMATC_36,0,0.0,175.2,,,Never selected
+MISSING__ECG_EGHEARTRAT_STD,0,0.0,287.0,,,Never selected
+QS1_SCORE3_LAST,0,0.0,228.4,,,Never selected
+CTCHLG_20,0,0.0,333.6,,,Never selected
+MHSOC_21,0,0.0,347.6,,,Never selected
+CTCSOC_14,0,0.0,230.6,,,Never selected
+VS_SYSBP_STD,0,0.0,332.6,,,Never selected
+CTCHLG_23,0,0.0,340.6,,,Never selected
+MHHLG_26,0,0.0,337.0,,,Never selected
+MISSING__VS_HRTRATE_STD,0,0.0,254.0,,,Never selected
+CTCHLG_4,0,0.0,260.8,,,Never selected
+VS_DIABP_LAST,0,0.0,222.8,,,Never selected
+CTCSOC_8,0,0.0,317.0,,,Never selected
+MHHLG_35,0,0.0,349.4,,,Never selected
+CTCSOC_7,0,0.0,253.0,,,Never selected
+SUR_RESIDIS_99_COUNT,0,0.0,378.2,,,Never selected
+QS1_SCORE2_FIRST,0,0.0,183.8,,,Never selected
+CTCHLG_13,0,0.0,337.8,,,Never selected
+ECG_QTINTERCAT_LAST,0,0.0,382.4,,,Never selected
+SAEHLG_35,0,0.0,333.2,,,Never selected
+MISSING__VS_WEIGHT_STD,0,0.0,304.4,,,Never selected
+MHHLG_72,0,0.0,355.2,,,Never selected
+MISSING__VS_BMI_MEAN,0,0.0,335.0,,,Never selected
+MISSING__ECG_QTCFTIME_STD,0,0.0,288.0,,,Never selected
+ECOG_BASELINE,0,0.0,371.2,,,Never selected
+MISSING__VS_DIABP_MEAN,0,0.0,200.8,,,Never selected
+MISSING__ECG_EGHEARTRAT_MEAN,0,0.0,251.4,,,Never selected
+CTCSOC_11,0,0.0,258.4,,,Never selected
+MHSOC_1,0,0.0,280.8,,,Never selected
+SAESOC_12,0,0.0,323.4,,,Never selected
+MISSING__SAESOC_1,0,0.0,295.8,,,Never selected
+SAESOC_13,0,0.0,337.0,,,Never selected
+PTMED_DURATION_MIN,0,0.0,259.4,,,Never selected
+STAGEINITDAY,0,0.0,248.4,,,Never selected
+SAESOC_6,0,0.0,380.6,,,Never selected
+SAEHLG_18,0,0.0,244.6,,,Never selected
+MISSING__ECG_PRINTERV_STD,0,0.0,284.8,,,Never selected
+QS1_SCORE3_FIRST,0,0.0,206.0,,,Never selected
+MHSOC_19,0,0.0,290.0,,,Never selected
+CTCSOC_12,0,0.0,96.2,,,Never selected
+VS_WEIGHT_LAST,0,0.0,223.0,,,Never selected
+ECG_QTCFTIME_LAST,0,0.0,255.0,,,Never selected
+VS_DIABP_COUNT,0,0.0,175.6,,,Never selected
+MISSING__ECOG_STD,0,0.0,255.0,,,Never selected
+RAD_LOC_UNIQUE,0,0.0,292.4,,,Never selected
+ECOG_N_RECORDS,0,0.0,152.8,,,Never selected
+MISSING__VS_HRTRATE_BASELINE,0,0.0,335.8,,,Never selected
+MISSING__ECG_QTINTERV_MEAN,0,0.0,324.8,,,Never selected
+MISSING__VS_WEIGHT_MEAN,0,0.0,304.2,,,Never selected
+MISSING__QS1_SCORE1_STD,0,0.0,235.0,,,Never selected
+SUR_DUPLICATE_DATE_GROUPS,0,0.0,296.0,,,Never selected
+MISSING__VS_HEIGHT_STD,0,0.0,285.2,,,Never selected
+MHHLG_36,0,0.0,144.0,,,Never selected
+SAEHLG_11,0,0.0,312.6,,,Never selected
+MISSING__VS_DIABP_STD,0,0.0,220.8,,,Never selected
+RAD_SET_3_COUNT,0,0.0,288.8,,,Never selected
+MHSOC_17,0,0.0,255.6,,,Never selected
+PTMEDSET_1_COUNT,0,0.0,317.2,,,Never selected
+CTCHLG_6,0,0.0,238.8,,,Never selected
+VS_HEIGHT_BASELINE,0,0.0,226.4,,,Never selected
+MHSOC_18,0,0.0,248.6,,,Never selected
+SAESOC_4,0,0.0,334.6,,,Never selected
+MHSOC_22,0,0.0,303.2,,,Never selected
+SAESOC_1,0,0.0,348.4,,,Never selected
+THERAPY2,0,0.0,191.8,,,Never selected
+MISSING__ECOG_BASELINE,0,0.0,285.0,,,Never selected
+QS2_SCORE5_COUNT,0,0.0,200.0,,,Never selected
+SAEHLG_24,0,0.0,238.0,,,Never selected
+CTCSOC_3,0,0.0,318.8,,,Never selected
+VS_N_RECORDS,0,0.0,104.8,,,Never selected
+ECG_QTCFTIME_COUNT,0,0.0,313.4,,,Never selected
+QS2_SCORE4_FIRST,0,0.0,321.2,,,Never selected
+SAESOC_15,0,0.0,359.4,,,Never selected
+MISSING__VS_HEIGHT_BASELINE,0,0.0,274.4,,,Never selected
+MISSING__ECG_QTINTERV_STD,0,0.0,328.8,,,Never selected
+MISSING__ECG_QRSINTERV_MEAN,0,0.0,314.6,,,Never selected
+ECG_PRINTERV_LAST,0,0.0,215.4,,,Never selected
+CTCSOC_16,0,0.0,374.0,,,Never selected
+MISSING__VS_WEIGHT_BASELINE,0,0.0,308.0,,,Never selected
+VS_DIABP_MEAN,0,0.0,212.6,,,Never selected
+SAECOUNT,0,0.0,314.0,,,Never selected
+MHSOC_23,0,0.0,296.2,,,Never selected
+MISSING__ECG_N_RECORDS,0,0.0,265.8,,,Never selected
+MISSING__QS2_SCORE5_MEAN,0,0.0,195.8,,,Never selected
+QS1_FIRST_DAY,0,0.0,303.4,,,Never selected
+ECOG_MIN,0,0.0,322.0,,,Never selected
+VS_DIABP_MIN,0,0.0,245.4,,,Never selected
+MISSING__ECG_QRSINTERV_STD,0,0.0,286.6,,,Never selected
+SAESOC_10,0,0.0,278.8,,,Never selected
+VS_WEIGHT_STD,0,0.0,346.2,,,Never selected
+MISSING__VS_BMI_STD,0,0.0,283.6,,,Never selected
+CTCSOC_10,0,0.0,203.8,,,Never selected
+RAD_RECORDS,0,0.0,274.4,,,Never selected
+QS1_N_RECORDS,0,0.0,230.2,,,Never selected
+MHSOC_2,0,0.0,276.0,,,Never selected
+MISSING__VS_HEIGHT_MEAN,0,0.0,334.4,,,Never selected
+CTCSOC_1,0,0.0,342.2,,,Never selected
+ECOG_MEAN,0,0.0,211.0,,,Never selected
+CTCSOC_6,0,0.0,233.4,,,Never selected
+VS_WEIGHT_BASELINE,0,0.0,277.4,,,Never selected
+SAESOC_5,0,0.0,357.8,,,Never selected
+QS2_LAST_DAY,0,0.0,247.0,,,Never selected
+MISSING__QS2_SCORE4_STD,0,0.0,230.4,,,Never selected
+VS_HEIGHT_COUNT,0,0.0,122.6,,,Never selected
+ECG_QTINTERV_MAX,0,0.0,208.8,,,Never selected
+CTCCOUNT,0,0.0,306.4,,,Never selected
+MHHLG_25,0,0.0,327.6,,,Never selected
+MISSING__QS2_N_RECORDS,0,0.0,225.8,,,Never selected
+MISSING__ECG_QTCFTIME_MEAN,0,0.0,268.8,,,Never selected
+QS2_N_RECORDS,0,0.0,241.0,,,Never selected
+MISSING__QS1_N_RECORDS,0,0.0,242.8,,,Never selected
+ECG_RRINTERV_COUNT,0,0.0,302.6,,,Never selected
+VS_WEIGHT_MAX,0,0.0,239.2,,,Never selected
+MHCOUNT,0,0.0,274.2,,,Never selected
+QS1_SCORE3_MEAN,0,0.0,198.0,,,Never selected
+VS_WEIGHT_MIN,0,0.0,262.6,,,Never selected
+VS_WEIGHT_MEAN,0,0.0,239.6,,,Never selected
